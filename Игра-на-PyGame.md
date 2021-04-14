@@ -1,4 +1,3 @@
-# Игра на PyGame
 ## Участники
 - Калякина Алина Дмитриевна, 520, https://github.com/AlinaKalyakina/PythonDevelopment2021.git
 - Маркобородов Андрей Александрович, 521, https://github.com/Markoborodov/PythonDevelopment2021.git
